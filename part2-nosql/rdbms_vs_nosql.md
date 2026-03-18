@@ -1,0 +1,9 @@
+## Database Recommendation
+
+For the core patient management system, I recommend **MySQL** (or another ACID-compliant RDBMS). Healthcare is a domain where data integrity is non-negotiable. Patient records — diagnoses, prescriptions, allergies — require ACID guarantees. A transaction like "admit patient, assign bed, update insurance" must fully commit or fully roll back. A partial write could log a medication order without triggering the corresponding allergy check, which is clinically dangerous.
+
+MongoDB operates on BASE semantics (Basically Available, Soft state, Eventually consistent), trading consistency for availability. The CAP theorem tells us that during a network partition, we must choose between Consistency and Availability. For patient safety, consistency wins — a temporarily unavailable system is safer than one returning stale or conflicting medical data. While MongoDB 4.0+ supports multi-document ACID transactions, this adds complexity not present natively in a relational model.
+
+Healthcare data is also inherently relational: patients have doctors, doctors have departments, prescriptions reference drugs with contraindications. These relationships are naturally expressed through normalized tables enforced with foreign keys. Regulatory frameworks like HIPAA and HL7 FHIR also align well with structured, auditable relational schemas.
+
+**Would the answer change for fraud detection?** Partially yes. Healthcare fraud detection — unusual billing patterns, duplicate claims, identity abuse — requires analyzing large volumes of semi-structured event streams in real time. A pure relational database struggles at this scale. The ideal architecture is **hybrid**: MySQL for the core patient system (ACID, compliance), and a separate NoSQL store such as MongoDB or Apache Cassandra for the fraud detection module handling high-throughput event data. Each system handles what it does best, without compromising patient data safety.

@@ -1,0 +1,105 @@
+[
+  {
+    "_id": "prod_elec_001",
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "category": "Electronics",
+    "brand": "Sony",
+    "sku": "SONY-WH1000XM5-BLK",
+    "price": 29990,
+    "currency": "INR",
+    "stock": 45,
+    "specs": {
+      "battery_life_hours": 30,
+      "noise_cancellation": true,
+      "connectivity": ["Bluetooth 5.2", "3.5mm jack", "USB-C"],
+      "driver_size_mm": 40,
+      "frequency_response": "4Hz-40,000Hz",
+      "weight_grams": 250,
+      "foldable": true
+    },
+    "warranty": {
+      "duration_years": 1,
+      "type": "Manufacturer",
+      "covers": ["Manufacturing defects", "Battery issues"]
+    },
+    "voltage": "5V DC (USB-C charging)",
+    "certifications": ["CE", "FCC", "BIS"],
+    "ratings": {
+      "average": 4.6,
+      "count": 3120
+    },
+    "tags": ["headphones", "wireless", "noise-cancelling", "premium"],
+    "in_stock": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "_id": "prod_cloth_001",
+    "name": "Men's Slim-Fit Cotton Chinos",
+    "category": "Clothing",
+    "brand": "Fabindia",
+    "sku": "FAB-CHINO-KHK-32",
+    "price": 1299,
+    "currency": "INR",
+    "stock": 200,
+    "attributes": {
+      "material": "100% Cotton",
+      "fit": "Slim Fit",
+      "color": "Khaki",
+      "available_sizes": ["28", "30", "32", "34", "36", "38"],
+      "available_colors": ["Khaki", "Navy Blue", "Olive Green", "Black"],
+      "care_instructions": ["Machine wash cold", "Do not bleach", "Tumble dry low"],
+      "season": ["Spring", "Summer", "Autumn"]
+    },
+    "gender": "Men",
+    "age_group": "Adult",
+    "country_of_origin": "India",
+    "certifications": ["GOTS Certified Organic Cotton"],
+    "ratings": {
+      "average": 4.2,
+      "count": 875
+    },
+    "tags": ["chinos", "cotton", "slim-fit", "casual", "workwear"],
+    "in_stock": true,
+    "created_at": "2024-02-10T08:00:00Z"
+  },
+  {
+    "_id": "prod_groc_001",
+    "name": "Organic Rolled Oats 1kg",
+    "category": "Grocery",
+    "brand": "True Elements",
+    "sku": "TE-OATS-ORG-1KG",
+    "price": 349,
+    "currency": "INR",
+    "stock": 520,
+    "attributes": {
+      "weight_kg": 1.0,
+      "packaging": "Resealable zip pouch",
+      "form": "Rolled"
+    },
+    "nutritional_info": {
+      "serving_size_grams": 40,
+      "calories_per_serving": 152,
+      "macros": {
+        "protein_g": 5.2,
+        "carbohydrates_g": 27.0,
+        "fat_g": 2.8,
+        "fiber_g": 3.9
+      },
+      "allergens": ["Gluten", "May contain traces of nuts"]
+    },
+    "expiry": {
+      "manufacture_date": "2025-01-01",
+      "best_before": "2025-12-31",
+      "shelf_life_months": 12
+    },
+    "certifications": ["FSSAI Licensed", "Organic Certified", "Non-GMO"],
+    "storage_instructions": "Store in a cool, dry place away from direct sunlight",
+    "ratings": {
+      "average": 4.4,
+      "count": 2210
+    },
+    "tags": ["oats", "organic", "healthy", "breakfast", "gluten-free-diet"],
+    "in_stock": true,
+    "created_at": "2025-01-10T06:00:00Z"
+  }
+]
